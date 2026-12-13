@@ -1,0 +1,6 @@
+{
+  "name": "DataSphere",
+  "description": "Collaborative Data Collection, Management, Validation & Visualization Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
